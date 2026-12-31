@@ -1,7 +1,10 @@
 body {
     background-color:darkblue;
     text-align:center;
-    font-size: 80px;
     color: white;
     font-family: Arial, sans-serif;
+}
+
+p {
+    font-size: 80px;
 }
