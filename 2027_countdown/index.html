@@ -1,0 +1,12 @@
+<p id="cd"></p>
+<script>
+  const target = new Date(2027, 0, 1).getTime();
+  setInterval(() => {
+    const s = Math.max(0, Math.floor((target - Date.now()) / 1000));
+    const d = Math.floor(s / 86400);
+    const h = Math.floor((s % 86400) / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    document.getElementById("cd").textContent =
+      `${d}d ${h}h ${m}m ${s % 60}s`;
+  }, 1000);
+</script>
