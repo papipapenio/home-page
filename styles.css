@@ -24,3 +24,7 @@ a:visited {
 a:active {
     color: cadetblue;
 }
+
+p {
+    font-size: large;
+}
